@@ -1,0 +1,32 @@
+.general-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 20px; 
+  row-gap: 25px;
+}
+
+@media (max-width: 750px){
+  .general-grid{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000px){
+  .general-grid{
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+body {
+  margin: 0px;
+  padding-top: 80px;
+  padding-left: 100px;
+  padding-right: 24px;
+  background-color: rgba(241, 241, 241, 0.8);
+}
+
+p{
+  margin-top: 0px;
+  margin-bottom: 0px;
+  font-family: Roboto;
+}
